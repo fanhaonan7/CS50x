@@ -1,0 +1,30 @@
+sort1=5000=random	real	0m0.039s
+sort1=5000=reversed	real	0m0.046s
+sort1=5000=sorted	real	0m0.002s
+sort1=10000=random	real	0m0.169s
+sort1=10000=reversed	real	0m0.182s
+sort1=10000=sorted	real	0m0.003s
+sort1=50000=random	real	0m5.058s
+sort1=50000=reversed	real	0m4.261s
+sort1=50000=sorted	real	0m0.008s
+=========
+sort2=5000=random	real	0m0.003s
+sort2=5000=reversed	real	0m0.003s
+sort2=5000=sorted	real	0m0.003s
+sort2=10000=random	real	0m0.004s
+sort2=10000=reversed	real	0m0.004s
+sort2=10000=sorted	real	0m0.004s
+sort2=50000=random	real	0m0.016s
+sort2=50000=reversed	real	0m0.012s
+sort2=50000=sorted	real	0m0.012s
+=========
+sort3=5000=random	real	0m0.021s
+sort3=5000=reversed	real	0m0.021s
+sort3=5000=sorted	real	0m0.019s
+sort3=10000=random	real	0m0.070s
+sort3=10000=reversed	real	0m0.080s
+sort3=10000=sorted	real	0m0.069s
+sort3=50000=random	real	0m1.747s
+sort3=50000=reversed	real	0m2.017s
+sort3=50000=sorted	real	0m1.785s
+=========

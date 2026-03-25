@@ -1,0 +1,24 @@
+HTML tags:
+<link>
+<script>
+<title>
+<div>
+<button>
+<span>
+<nav>
+<a>
+<h3>
+<p>
+<ul>
+<li>
+
+CSS properties:
+body
+.container
+header
+.section
+.section.active
+p
+
+Using Bootstrap Navbar to set up the navigation bar.
+Using script.js to change the background color of content blocks when the cursor moves over them.

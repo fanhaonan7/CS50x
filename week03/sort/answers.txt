@@ -1,0 +1,11 @@
+sort1 uses: bubble sort
+
+How do you know?: The time required to sort the sorted file is significantly shorter than that for the random and reversed files.
+
+sort2 uses: merge sort
+
+How do you know?: Compared with programs sort1 and sort3, sort2 requires much less time to sort the sorted, random, and reversed files.
+
+sort3 uses: selection sort
+
+How do you know?: The sorting times for the sorted, random, and reversed files are comparable and all relatively long.
